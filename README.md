@@ -14,12 +14,4 @@ This experiment measures the value of a label quality audit on Turkish voice dat
 
 ## Data
 
-Mozilla Common Voice Scripted Speech 27.0 Turkish, CC0. It ships with 121,612 validated clips and 5,061 invalidated clips, so the first phase can simulate the audit loop with community validated labels before any real labeling effort. The second phase audits a slice for real.
-
-## Controls
-
-Same model and training settings in both runs. The held out test set is fixed before training starts, is never trained on, and never changes. That way the measured gap is label quality, not tuning.
-
-## Week one
-
-Download a small validated slice, log clip counts, duration, and speaker overlap, and hold out the fixed test set.
+Mozilla Common Voice Scripted Speech 28.0 Turkish, CC0. It ships with 121,681 validated clips and 5,089 invalidated clips, so the first phase can simulate the audit loop with community validated labels before any real labeling effort. The second phase audits a slice for real.
